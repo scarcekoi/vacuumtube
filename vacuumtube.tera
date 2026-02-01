@@ -4,4 +4,16 @@ whiskers:
   matrix:
     - flavor
   filename: "themes/{{flavor.identifier}}/catppuccin-{{flavor.identifier}}.css"
+  hex_format: "#{{r}}{{g}}{{b}}"
 ---
+body {
+  background-color: {{crust.hex}} !important;
+}
+
+#container {
+  background-color: {{base.hex}} !important;
+}
+
+.hsdF6b {
+  background-image: linear-gradient(to left,{{base.hex}},{{crust.hex}}) !important;
+}
